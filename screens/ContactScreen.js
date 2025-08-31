@@ -23,16 +23,16 @@ const ContactScreen = ({ navigation }) => {
         
         <View style={styles.contactInfo}>
           <Text style={styles.infoTitle}>Dirección</Text>
-          <Text style={styles.infoText}>Av. de la Prensa N37-123 y Cuero y Caicedo</Text>
-          
+          <Text style={styles.infoText}>Av. 29 mayo y calle latacunga</Text>
+
           <Text style={styles.infoTitle}>Teléfono</Text>
-          <TouchableOpacity onPress={() => Linking.openURL('tel:+59322440000')}>
-            <Text style={[styles.infoText, styles.link]}>+593 2-244-0000</Text>
+          <TouchableOpacity onPress={() => Linking.openURL('tel:+5930994026549')}>
+            <Text style={[styles.infoText, styles.link]}>+593 099 402 6549</Text>
           </TouchableOpacity>
           
           <Text style={styles.infoTitle}>Correo electrónico</Text>
-          <TouchableOpacity onPress={() => Linking.openURL('mailto:info@isujapon.edu.ec')}>
-            <Text style={[styles.infoText, styles.link]}>info@isujapon.edu.ec</Text>
+          <TouchableOpacity onPress={() => Linking.openURL('mailto:japonteescucha@itsjapon.edu.ec')}>
+            <Text style={[styles.infoText, styles.link]}>japonteescucha@itsjapon.edu.ec</Text>
           </TouchableOpacity>
         </View>
         

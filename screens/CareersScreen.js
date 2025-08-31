@@ -19,38 +19,32 @@ const CareersScreen = ({ navigation }) => {
   const careers = [
     {
       id: 1,
-      title: 'Logística',
-      description: 'Forma profesionales capaces de gestionar y optimizar procesos logísticos.',
-      details: 'La carrera de Logística tiene una duración de 4 años. Los egresados podrán trabajar en empresas de transporte, almacenamiento y distribución, así como en departamentos de supply chain de diversas industrias. Incluye prácticas profesionales obligatorias en el último año.',
-      icon: 'boat'
+      title: 'Técnico/a Superior en Enfermería',
+      description: 'Modalidad: Presencial                           Duración: 2 años (4 semestres)                      Título: Técnico/a Superior en Enfermería',
+      details: 'La carrera de Técnico/a Superior en Enfermería tiene una duración de 2 años. Los egresados podrán trabajar en hospitales, clínicas y centros de salud, así como en programas de atención domiciliaria. Incluye prácticas profesionales obligatorias en el último año.',
+      icon: 'medkit'
+      
     },
     {   
       id: 2,
-      title: 'Ingeniería en Sistemas',
-      description: 'Prepara expertos en el desarrollo y gestión de sistemas informáticos.',
-      details: 'Duración: 5 años. Plan de estudios incluye programación, bases de datos, inteligencia artificial y seguridad informática. Los estudiantes tienen acceso a laboratorios especializados y oportunidades de intercambio internacional. Alta demanda laboral con múltiples especializaciones posibles.',
+      title: 'Técnico/a Superior en Desarrollo de Software',
+      description: 'Modalidad: Presencial                           Duración: 2 años (4 semestres)                      Título: Técnico/a Superior en Desarrollo de Software',
+      details: 'Forma profesionales capaces de gestionar el diseño, desarrollo de software y automatización de procesos. Incluye soporte de infraestructura tecnológica, redes de datos y gestión de proyectos con estándares internacionales.',
       icon: 'laptop'
     },
     {
       id: 3,
-      title: 'Ingeniería Civil',
-      description: 'Forma profesionales en el diseño y construcción de obras civiles.',
-      details: 'Carrera de 5 años de duración. Enfocada en el diseño, construcción y mantenimiento de infraestructuras como puentes, carreteras, edificios y sistemas hidráulicos. Incluye trabajo de campo y prácticas profesionales supervisadas. Reconocimiento internacional por su excelencia académica.',
-      icon: 'construct'
+      title: 'Tecnólogo/a Superior en Gastronomía',
+      description: 'Modalidad: Presencial                           Duración: 2 años (4 semestres)                      Título: Tecnólogo/a Superior en Gastronomía',
+      details: 'Forma profesionales para ejercer en cocina o departamentos de alimentos y bebidas en restaurantes, hoteles, cruceros y más. Incluye métodos de cocción, elaboración de platos nacionales e internacionales y planificación de menús.',
+      icon: 'restaurant'
     },
     {
       id: 4,
-      title: 'Ciencia de Datos',
-      description: 'Prepara expertos en el análisis y gestión de datos para la toma de decisiones.',
-      details: 'Duración: 4 años. Enseña técnicas avanzadas de análisis estadístico, machine learning y visualización de datos. Colaboración con empresas tecnológicas para proyectos reales. Alta empleabilidad en sectores como fintech, salud, retail y tecnología.',
-      icon: 'stats-chart'
-    },
-    {
-      id: 5,
-      title: 'Gestión de Recursos Humanos',
-      description: 'Forma profesionales en la gestión de recursos humanos y relaciones laborales.',
-      details: 'Carrera de 4 años que combina conocimientos de psicología, derecho laboral y administración. Enfoque en reclutamiento, capacitación, desarrollo organizacional y clima laboral. Prácticas profesionales en empresas asociadas y oportunidades de especialización en áreas específicas de RRHH.',
-      icon: 'people'
+      title: 'Tecnólogo/a Superior en Educación Inicial',
+      description: 'Modalidad: Presencial                           Duración: 2 años (4 semestres)                      Título: Tecnólogo/a Superior en Educación Inicial',
+      details: 'Forma profesionales en la enseñanza y cuidado de la primera infancia. Incluye prácticas en instituciones educativas y enfoques pedagógicos innovadores.',
+      icon: 'school'
     },
   ];
 

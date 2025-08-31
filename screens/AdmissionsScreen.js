@@ -27,10 +27,11 @@ const AdmissionsScreen = ({ navigation }) => {
   ];
 
   const requiredDocuments = [
-    'Copia de la cédula de identidad',
-    'Certificado de estudios secundarios',
-    'Foto tamaño carnet',
-    'Formulario de aplicación completo',
+    '2 Copias a color de cédula de ciudadanía.',
+    '2 Copias a color papeleta de votación.',
+    '2 Copias a color título bachiller (notariado).',
+    '2 Copias a color de acta de grado (notariado).',
+    'pago de matrícula.',
   ];
 
   const importantDates = [
@@ -90,7 +91,7 @@ const AdmissionsScreen = ({ navigation }) => {
         
         <TouchableOpacity 
           style={styles.applyButton}
-          onPress={() => Linking.openURL('https://isujapon.edu.ec/admisiones')}
+          onPress={() => Linking.openURL('https://https://itsjapon.edu.ec/')}
         >
           <Text style={styles.applyButtonText}>Aplicar Ahora</Text>
         </TouchableOpacity>
@@ -104,14 +105,14 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    padding: 20,
+    padding: 15,
   },
   sectionTitle: {
     fontSize: 20,
     fontWeight: 'bold',
     marginTop: 20,
     marginBottom: 10,
-    color: '#b90fecff',
+    color: '#741192ff',
   },
   sectionDescription: {
     fontSize: 16,
@@ -120,7 +121,7 @@ const styles = StyleSheet.create({
   stepCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#f8f9f9',
+    backgroundColor: '#d8e0e0ff',
     padding: 15,
     borderRadius: 8,
     marginBottom: 10,
